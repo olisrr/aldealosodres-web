@@ -8,6 +8,31 @@ agent:
   method: "GET"
 ---
 
+## Aldea Los Odres y la Región en vídeo
+
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+
+Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
+
 ![Casas rurales en la montaña de Moratalla](https://aldealosodres.es/fotos/2023/07/Casas-Rurales-Moratalla-Aldea-Los-Odres-optimized.webp)
 
 # Bienvenidos a Aldea Los Odres
@@ -127,31 +152,6 @@ Saca tu lado más aventurero y piérdete en la naturaleza
 lunas
 
 Espectaculares noches llenas de estrellas
-
-## Aldea Los Odres y la Región en vídeo
-
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
--   
-
-Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
 
 ## Descubre nuestras actividades
 
