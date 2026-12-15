@@ -13,6 +13,31 @@ agent:
 La mejor forma de disfrutar de la naturaleza y su entorno.  
 Descubre nuestras actividades y disfruta del aire puro y un entorno mágico y verde.
 
+## Nuestros favoritos de la Región
+
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+-   
+
+Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
+
  [![Dónde pasar Fin de Año en Murcia: despide el año en una casa rural](https://aldealosodres.es/fotos/2026/10/0055-817x1024.webp) Navidad
 
 ### Dónde pasar Fin de Año en Murcia: despide el año en una casa rural](https://aldealosodres.es/donde-pasar-fin-de-ano-en-murcia-casa-rural/) [![Puente de diciembre en Murcia: por qué reservar ya tu casa rural](https://aldealosodres.es/fotos/2022/03/aldea-los-odres-fotos-alojaminetos13-1024x683.webp) Planes
