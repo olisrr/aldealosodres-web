@@ -12,6 +12,7 @@
 ## Páginas principales
 
 - [Cabañas](https://aldealosodres.es/cabanas/index.md): las 8 cabañas, equipamiento, servicios, cómo llegar y reservar
+- [Casas rurales](https://aldealosodres.es/casas/index.md): las 5 casas rurales (Hipólita, Tía Lola, Tía Juana, Chola, Estanislao), de 1 a 4 dormitorios, jacuzzi, chimenea, piscina comunitaria
 - [Restaurante Asador Los Odres](https://aldealosodres.es/restaurante/index.md): carnes a la brasa, horarios y teléfono
 - [Contacto](https://aldealosodres.es/contacto/index.md): teléfono, email, dirección y formulario
 - [Actividades](https://aldealosodres.es/actividades-los-odres/index.md): rutas, pueblos, gastronomía y planes de la zona

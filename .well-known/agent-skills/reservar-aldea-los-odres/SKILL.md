@@ -10,7 +10,7 @@ Aldea Los Odres es un complejo rural en Los Odres (Moratalla, Región de Murcia)
 ## Alojamientos
 
 - **Cabañas** (8): madera, 2 dormitorios (1 cama de matrimonio y 2 individuales + sofá cama), hasta 5 personas, 1 baño, piscina privada, barbacoa, cocina completa, terraza, WiFi, Smart TV, parking.
-- **Casas rurales**: casas de la aldea, reserva aparte.
+- **Casas rurales** (5): Casa Hipólita (loft con jacuzzi y chimenea), Casa de la Tía Lola (3 habitaciones, 2 jacuzzis), Casa de la Tía Juana (3 habitaciones, chimenea), Casa Chola (3 habitaciones), Casa Estanislao (4 habitaciones, barbacoa); hasta 10 huéspedes, baño en cada dormitorio, piscina comunitaria, admiten mascotas. Ver https://aldealosodres.es/casas/index.md
 
 ## Cómo reservar
 
