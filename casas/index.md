@@ -183,6 +183,10 @@ Piscina comunitaria
 -   Salón y cocina
 -   Piscina común
 
+## Las casas en vídeo
+
+Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
+
 ## Los Odres, Región de Murcia, España
 
 En Aldea Los Odres encontrarás el aire más limpio y las temperaturas más bajas de toda la región. En pleno corazón del Macizo de Revolcadores, Los Odres es el sitio perfecto en donde disfrutar de la relajación de un entorno rural rodeado de naturaleza.

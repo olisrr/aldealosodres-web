@@ -128,6 +128,10 @@ lunas
 
 Espectaculares noches llenas de estrellas
 
+## Aldea Los Odres en vídeo
+
+Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
+
 ## Descubre nuestras actividades
 
 Aldea Los Odres ofrece variedad de actividades, como diferentes rutas de senderismo, en concreto te recomendamos la subida al pico más alto de toda la Región, el Macizo de Revolcadores. También podrás descubrir los mágicos pueblos de los alrededores o emprender aventuras por montaña con las que disfrutar de la naturaleza.

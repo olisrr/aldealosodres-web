@@ -198,6 +198,10 @@ Esta cabaña se inspira en las rosas, una planta muy común en nuestro día a d�
 
 El árbol del almendro nos regala flores y frutos. Las flores poseen propiedades relajantes, que te alejarán del estrés y el cansancio de la rutina. Su aceite posee muchas aplicaciones en el mundo de la belleza. La almendra, es un fruto con increíbles propiedades nutricionales, llenas de calcio, buenas para el cerebro y el corazón.
 
+## Las cabañas en vídeo
+
+Más en [TikTok](https://www.tiktok.com/@aldealosodres) e [Instagram](https://www.instagram.com/aldealosodres/)
+
 ## Los Odres, Región de Murcia, España
 
 En Aldea Los Odres encontrarás el aire más limpio y las temperaturas más bajas de toda región. En pleno corazón del Macizo de Revolcadores, Los Odres es el sitio perfecto en donde disfrutar de la relajación de un entorno rural rodeado de naturaleza.
