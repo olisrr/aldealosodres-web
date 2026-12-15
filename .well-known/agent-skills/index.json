@@ -4,9 +4,9 @@
     {
       "name": "reservar-aldea-los-odres",
       "type": "skill-md",
-      "description": "Consultar disponibilidad y reservar una cabaña o casa rural en Aldea Los Odres (Moratalla, Murcia), o contactar con el alojamiento y su restaurante.",
+      "description": "Consultar disponibilidad y reservar una cabaña o casa rural en Aldea Los Odres (Moratalla, Murcia), o contactar con el alojamiento.",
       "url": "/.well-known/agent-skills/reservar-aldea-los-odres/SKILL.md",
-      "digest": "sha256:f0bebe15e47a000fbe6ca60be58854f5a53cc21d8f5bb1ad7161dbe54e506064"
+      "digest": "sha256:2b1b98afa9d03b8d412c22bc5a66300582e339e0ebe4c03e17991da608a458d5"
     }
   ]
 }

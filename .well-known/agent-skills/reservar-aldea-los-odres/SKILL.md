@@ -26,7 +26,7 @@ No inventes precios ni disponibilidad: dependen de las fechas y solo los da Clou
 - Teléfono: +34 657 88 27 74
 - Email: reservas@aldealosodres.com
 - Dirección: Calle Pozo, 1, 30414 Los Odres, Murcia
-- Restaurante Asador Los Odres: C. del Barranco, 24, 30414 Los Odres · +34 657 48 62 72 · martes a domingo (lunes cerrado)
+- Restaurante Asador Los Odres: C. del Barranco, 24, 30414 Los Odres · +34 657 48 62 72 · confirmar horario y apertura por teléfono
 
 ## Más información
 
