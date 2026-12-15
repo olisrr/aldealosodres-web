@@ -19,20 +19,18 @@ carne a la brasa
 
 [+34 657 48 62 72](tel:+34657486272)
 
-De Martes a Viernes:
+De Martes a Viernes
 
-13:30h – 16:30h
+13:30h – 16:30h · 20:00h – 00:00h
 
-20:00h – 00:00h
+Sábado
 
-Sábado:
+09:00h – 16:30h · 20:00h – 00:00h
 
-09:00h – 16:30h
-
-20:00h – 00:00h
-
-Domingos:
+Domingos
 
 09:00h – 16:30h
 
-Lunes: Cerrado
+Lunes
+
+Cerrado
